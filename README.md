@@ -7,7 +7,7 @@ This app allows users to search for any city and get real-time weather updates w
 ##  Features
 -  Search weather by city name
 -  Shows temperature, min & max temp
--  Wind speed & 💧 Humidity details
+-  Wind speed &  Humidity details
 -  Dynamic background based on weather condition (Sunny, Rainy, Cloudy, Snowy, etc.)
 -  Responsive design using TailwindCSS
 -  Fast and simple React app
@@ -20,7 +20,7 @@ This app allows users to search for any city and get real-time weather updates w
 - **OpenWeatherMap API** – Weather data
 
 
-## 🌐 Deployment
+##  Deployment
 This project is deployed on **Vercel**:  
 [Live Demo](https://weather-app-theta-five-65.vercel.app/)
 
